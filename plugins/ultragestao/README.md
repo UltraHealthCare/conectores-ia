@@ -24,7 +24,7 @@ Você também pode pedir em português, sem comando.
 
 ## Como funciona
 
-- O acesso é pelo seu login da gestão. Na primeira vez, o Claude abre a página de entrada e você
-  escolhe o que autorizar: leitura e, se quiser, cadastro e agendamento.
+- O acesso é pelo seu login da gestão. Na primeira vez, o Claude abre a página de entrada, que
+  mostra o que a IA vai poder fazer: consultar, cadastrar e agendar.
 - Você só vê e altera o que o seu perfil já permite na gestão.
 - Nada é gravado sem a sua confirmação: o Claude mostra um resumo e espera o seu "sim".
