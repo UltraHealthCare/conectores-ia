@@ -1,0 +1,8 @@
+{
+  "name": "ultragestao",
+  "displayName": "UltraGestão",
+  "version": "0.1.0",
+  "description": "Conecta o Claude à gestão de clínicas da Ultra Health Care (agenda, pacientes, PIT, autorizações, implantação). Versão de homologação: aponta para o MCP beta.",
+  "author": { "name": "Ultra Health Care" },
+  "keywords": ["gestao", "clinica", "agenda", "mcp"]
+}

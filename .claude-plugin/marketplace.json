@@ -1,0 +1,12 @@
+{
+  "name": "ultrahealthcare",
+  "owner": { "name": "Ultra Health Care" },
+  "metadata": { "description": "Plugins da Ultra Health Care para o Claude." },
+  "plugins": [
+    {
+      "name": "ultragestao",
+      "source": "./plugins/ultragestao",
+      "description": "Conecta o Claude à gestão de clínicas da Ultra Health Care: agenda, pacientes, PIT, autorizações e implantação."
+    }
+  ]
+}
