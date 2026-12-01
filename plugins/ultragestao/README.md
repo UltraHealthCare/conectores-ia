@@ -1,11 +1,5 @@
 # UltraGestão para o Claude Code
 
-> [!WARNING]
-> **Ambiente de homologação, com dados de teste. Não é a versão final.** Este plugin aponta para `https://mcp-beta.ultrahealth.care/gestao`.
-> O acesso é liberado pela Ultra Health Care: só entra quem ela habilitou para o teste. O
-> endereço vai mudar quando a versão definitiva for publicada, e quem conectou agora vai
-> precisar conectar de novo.
-
 Conecta o Claude Code à gestão da sua clínica na Ultra Health Care: agenda, pacientes, PIT,
 autorizações e implantação.
 

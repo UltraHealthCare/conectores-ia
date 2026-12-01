@@ -1,11 +1,5 @@
 # Ultra Health Care na sua IA
 
-> [!WARNING]
-> **Ambiente de homologação, com dados de teste. Não é a versão final.**
-> O acesso é liberado pela Ultra Health Care: só entra quem ela habilitou para o teste. O
-> endereço vai mudar quando a versão definitiva for publicada, e quem conectou agora vai
-> precisar conectar de novo.
-
 Use a gestão da sua clínica conversando com a IA que você já usa: ver a agenda, achar horários
 livres, acompanhar PITs e autorizações, agendar, remarcar e cadastrar por planilha na implantação.
 
@@ -20,7 +14,7 @@ Quero usar a UltraGestão (gestão de clínicas da Ultra Health Care) aqui com v
 
 Se você é o Claude Code: rode no terminal, nesta ordem, `claude plugin marketplace add UltraHealthCare/ultragestao` e `claude plugin install ultragestao@ultrahealthcare`, e confira com `claude plugin list`. Depois me peça para fechar e abrir o Claude Code, digitar /mcp, escolher ultragestao e entrar com o meu login da gestão.
 
-Se você é outra IA: me guie, um passo de cada vez, para adicionar um conector pelo endereço https://mcp-beta.ultrahealth.care/gestao (é um servidor MCP remoto; o login é feito por mim, sem chave de API).
+Se você é outra IA: me guie, um passo de cada vez, para adicionar um conector pelo endereço https://mcp.ultrahealth.care/gestao (é um servidor MCP remoto; o login é feito por mim, sem chave de API).
 
 Não peça a minha senha: eu mesmo entro, na página da Ultra Health Care que vai abrir no navegador.
 ```
@@ -41,7 +35,7 @@ Care; a IA não vê.
 
 | Produto | Para quê | Situação |
 |---|---|---|
-| **UltraGestão** | Agenda, pacientes, PIT, autorizações e implantação da clínica | Em homologação (testes) |
+| **UltraGestão** | Agenda, pacientes, PIT, autorizações e implantação da clínica | Disponível |
 | **Laudos (UltraFetal)** | Sistema de laudos | Em preparação, sem data definida |
 
 O restante desta página é sobre a UltraGestão.
@@ -54,8 +48,12 @@ vez só. Os demais só entram com o próprio login da gestão.
 O endereço do conector é o mesmo em todas as ferramentas:
 
 ```text
-https://mcp-beta.ultrahealth.care/gestao
+https://mcp.ultrahealth.care/gestao
 ```
+
+Quem conectou durante a fase de testes precisa conectar de novo: remova o conector antigo e
+adicione este endereço. No Claude Code, basta atualizar o plugin
+(`claude plugin update ultragestao@ultrahealthcare`) e entrar de novo pelo `/mcp`.
 
 Os nomes de menus abaixo são os da ajuda oficial de cada ferramenta e podem aparecer traduzidos
 ou mudar. Na dúvida, siga o link de ajuda de cada uma.
@@ -120,7 +118,7 @@ Ajuda oficial: [plugins](https://code.claude.com/docs/en/discover-plugins) e [MC
 #### Codex (linha de comando)
 
 ```bash
-codex mcp add ultragestao --url https://mcp-beta.ultrahealth.care/gestao
+codex mcp add ultragestao --url https://mcp.ultrahealth.care/gestao
 ```
 
 ```bash

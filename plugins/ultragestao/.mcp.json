@@ -2,7 +2,7 @@
   "mcpServers": {
     "ultragestao": {
       "type": "http",
-      "url": "https://mcp-beta.ultrahealth.care/gestao"
+      "url": "https://mcp.ultrahealth.care/gestao"
     }
   }
 }
