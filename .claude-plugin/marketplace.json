@@ -7,6 +7,11 @@
       "name": "ultragestao",
       "source": "./plugins/ultragestao",
       "description": "Conecta o Claude à gestão de clínicas da Ultra Health Care: agenda, pacientes, PIT, autorizações e implantação."
+    },
+    {
+      "name": "ultrafetal",
+      "source": "./plugins/ultrafetal",
+      "description": "Conecta o Claude aos laudos do UltraFetal da Ultra Health Care: exames, laudos e configuração de formulários, só consulta."
     }
   ]
 }

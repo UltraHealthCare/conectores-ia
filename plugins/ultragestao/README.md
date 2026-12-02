@@ -11,7 +11,7 @@ ChatGPT) estão na [página principal](../../README.md).
 No terminal (precisa do `git` instalado):
 
 ```bash
-claude plugin marketplace add UltraHealthCare/ultragestao
+claude plugin marketplace add UltraHealthCare/conectores-ia
 ```
 
 ```bash

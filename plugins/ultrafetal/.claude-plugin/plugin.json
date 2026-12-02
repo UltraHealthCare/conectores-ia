@@ -1,0 +1,8 @@
+{
+  "name": "ultrafetal",
+  "displayName": "UltraFetal",
+  "version": "0.2.0",
+  "description": "Conecta o Claude aos laudos do UltraFetal da Ultra Health Care (exames, laudos e configuração de formulários, só leitura).",
+  "author": { "name": "Ultra Health Care" },
+  "keywords": ["ultrafetal", "laudo", "ultrassom", "mcp"]
+}

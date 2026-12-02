@@ -1,18 +1,26 @@
 # Ultra Health Care na sua IA
 
-Use a gestão da sua clínica conversando com a IA que você já usa: ver a agenda, achar horários
-livres, acompanhar PITs e autorizações, agendar, remarcar e cadastrar por planilha na implantação.
+Use os sistemas da Ultra Health Care conversando com a IA que você já usa (Claude, ChatGPT e
+outras).
+
+| Produto | Para quê | Endereço do conector |
+|---|---|---|
+| **UltraGestão** | Agenda, pacientes, PIT, autorizações e implantação da clínica | `https://mcp.ultrahealth.care/gestao` |
+| **UltraFetal** | Exames, laudos e configuração de formulários, só consulta | `https://mcp.ultrahealth.care/laudo` |
 
 **Use a conta de IA da clínica, não uma conta pessoal.**
+
+Esta página começa pela UltraGestão. O UltraFetal tem a [seção própria](#ultrafetal-laudos).
 
 ## Comece em 1 minuto
 
 Copie o texto abaixo e cole na sua IA. Ela faz a instalação ou guia você, um passo de cada vez.
+Para o UltraFetal, use o [texto da seção dele](#ultrafetal-laudos).
 
 ```text
 Quero usar a UltraGestão (gestão de clínicas da Ultra Health Care) aqui com você.
 
-Se você é o Claude Code: rode no terminal, nesta ordem, `claude plugin marketplace add UltraHealthCare/ultragestao` e `claude plugin install ultragestao@ultrahealthcare`, e confira com `claude plugin list`. Depois me peça para fechar e abrir o Claude Code, digitar /mcp, escolher ultragestao e entrar com o meu login da gestão.
+Se você é o Claude Code: rode no terminal, nesta ordem, `claude plugin marketplace add UltraHealthCare/conectores-ia` e `claude plugin install ultragestao@ultrahealthcare`, e confira com `claude plugin list`. Depois me peça para fechar e abrir o Claude Code, digitar /mcp, escolher ultragestao e entrar com o meu login da gestão.
 
 Se você é outra IA: me guie, um passo de cada vez, para adicionar um conector pelo endereço https://mcp.ultrahealth.care/gestao (é um servidor MCP remoto; o login é feito por mim, sem chave de API).
 
@@ -30,15 +38,6 @@ Mostre a agenda de hoje da minha clínica.
 
 Você entra com o mesmo e-mail e senha da gestão. A senha é digitada só na página da Ultra Health
 Care; a IA não vê.
-
-## Produtos
-
-| Produto | Para quê | Situação |
-|---|---|---|
-| **UltraGestão** | Agenda, pacientes, PIT, autorizações e implantação da clínica | Disponível |
-| **Laudos (UltraFetal)** | Sistema de laudos | Em preparação, sem data definida |
-
-O restante desta página é sobre a UltraGestão.
 
 ## Conectar na sua IA
 
@@ -100,7 +99,7 @@ Além da conexão, instala os comandos prontos. Precisa do `git` instalado no co
 1. No terminal, rode:
 
    ```bash
-   claude plugin marketplace add UltraHealthCare/ultragestao
+   claude plugin marketplace add UltraHealthCare/conectores-ia
    ```
 
    ```bash
@@ -110,7 +109,7 @@ Além da conexão, instala os comandos prontos. Precisa do `git` instalado no co
 2. Feche e abra o Claude Code.
 3. Digite `/mcp`, escolha `ultragestao` e entre com o seu login da gestão no navegador.
 
-De dentro do Claude Code, os comandos são `/plugin marketplace add UltraHealthCare/ultragestao`
+De dentro do Claude Code, os comandos são `/plugin marketplace add UltraHealthCare/conectores-ia`
 e `/plugin install ultragestao@ultrahealthcare`.
 
 Ajuda oficial: [plugins](https://code.claude.com/docs/en/discover-plugins) e [MCP](https://code.claude.com/docs/en/mcp).
@@ -261,6 +260,68 @@ para de funcionar junto.
 | Pede login de novo, ou parou de responder | A sessão venceu. Saia e entre de novo |
 | A lista veio cortada | As listas vêm de 20 em 20 e os períodos têm no máximo 31 dias. Peça "mostre mais" ou um período menor |
 | A IA não tem certeza se gravou | Peça para ela conferir a agenda antes de tentar de novo |
+
+## UltraFetal (laudos)
+
+Consulte os exames e laudos do UltraFetal conversando com a sua IA: listar os exames do dia,
+conferir o que vai para a impressão de um laudo e entender como um campo está configurado na
+clínica. **Só consulta:** a IA não altera exame, laudo nem formulário.
+
+### Comece em 1 minuto
+
+```text
+Quero usar o UltraFetal (laudos da Ultra Health Care) aqui com você.
+
+Se você é o Claude Code: rode no terminal, nesta ordem, `claude plugin marketplace add UltraHealthCare/conectores-ia` e `claude plugin install ultrafetal@ultrahealthcare`, e confira com `claude plugin list`. Depois me peça para fechar e abrir o Claude Code, digitar /mcp, escolher ultrafetal e entrar com a minha conta do UltraFetal.
+
+Se você é outra IA: me guie, um passo de cada vez, para adicionar um conector pelo endereço https://mcp.ultrahealth.care/laudo (é um servidor MCP remoto; o login é feito por mim, sem chave de API).
+
+Não peça a minha senha: eu mesmo entro, na página da Ultra Health Care que vai abrir no navegador.
+```
+
+Você entra com a sua conta do UltraFetal. A senha é digitada só na página da Ultra Health Care;
+a IA não vê.
+
+### Conectar
+
+O passo a passo é o mesmo da [UltraGestão](#conectar-na-sua-ia), trocando o nome e o endereço:
+
+| Onde | O que muda |
+|---|---|
+| Claude e ChatGPT | Nome `UltraFetal` e endereço `https://mcp.ultrahealth.care/laudo`. No ChatGPT, o plano Pro basta, porque o UltraFetal só consulta |
+| Claude Code | `claude plugin marketplace add UltraHealthCare/conectores-ia` e `claude plugin install ultrafetal@ultrahealthcare`; depois `/mcp`, `ultrafetal` |
+| Codex | `codex mcp add ultrafetal --url https://mcp.ultrahealth.care/laudo` e `codex mcp login ultrafetal` |
+| VS Code | Endereço `https://mcp.ultrahealth.care/laudo` e identificador `ultrafetal` |
+
+Se você já usa a UltraGestão no Claude Code, o marketplace já está adicionado: basta o
+`claude plugin install ultrafetal@ultrahealthcare`.
+
+### O que dá para fazer
+
+| Assunto | Exemplo de pedido |
+|---|---|
+| Exames do dia | "Quais exames a minha clínica fez hoje?" |
+| Achar um exame | "Ache os exames da paciente Helena Duarte deste mês." |
+| Conferir um laudo | "No último exame da Helena, o que saiu na seção de biometria fetal?" |
+| Valor estranho | "Por que o peso fetal do exame de hoje das 10h saiu tão baixo?" |
+| Formulário | "Por que o campo de translucência nucal não aparece no laudo da minha clínica?" |
+
+Os nomes dos exemplos são fictícios. Comandos do plugin no Claude Code:
+`/ultrafetal:exames-do-dia [AAAA-MM-DD]`, `/ultrafetal:conferir-laudo [paciente ou exame]` e
+`/ultrafetal:formulario [formulário ou campo]`.
+
+### Segurança e acesso
+
+- **Você só vê as clínicas liberadas para você no UltraFetal.** "Não encontrado" pode ser falta de
+  acesso: a resposta é a mesma de propósito. O acesso é liberado no Perfil do UltraFetal ou pelo
+  suporte, e pode levar 1 minuto para valer.
+- **A IA não altera nada.** Quando algo precisa mudar, ela diz o quê e onde, e a mudança é feita
+  no UltraFetal.
+- **Dados de paciente são sigilosos.** O que for consultado passa a fazer parte da conversa na
+  ferramenta de IA: use a conta da clínica, cada pessoa com o próprio login, e não compartilhe a
+  conversa.
+- **Para desconectar**, siga a tabela [Como desconectar](#como-desconectar) trocando
+  `ultragestao` por `ultrafetal`.
 
 ## Suporte
 

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "ultrafetal": {
+      "type": "http",
+      "url": "https://mcp.ultrahealth.care/laudo"
+    }
+  }
+}
