@@ -3,8 +3,8 @@
 Conecta o Claude Code aos laudos do UltraFetal da Ultra Health Care: exames, laudos e configuração
 de formulários. **Só consulta:** nada é alterado no UltraFetal.
 
-O passo a passo para outras IAs (Claude no site, ChatGPT) está na
-[página principal](../../README.md#ultrafetal-laudos).
+Exemplos, segurança e o passo a passo para outras IAs (Claude no site, ChatGPT) estão na
+[página principal](../../README.md#conectar-na-sua-ia).
 
 ## Instalar
 
